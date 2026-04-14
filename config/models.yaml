@@ -1,0 +1,13 @@
+# Model registry configuration
+# Add your ONNX models here
+
+models:
+  # Example model configuration
+  # gpt2-small:
+  #   path: "models/gpt2-small.onnx"
+  #   tokenizer: "gpt2"
+  #   max_length: 1024
+  #   description: "GPT-2 small model for text generation"
+  #   enabled: true
+
+  # Add more models as needed

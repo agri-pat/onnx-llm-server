@@ -1,0 +1,36 @@
+# Default server configuration
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 1
+  timeout_seconds: 30
+
+inference:
+  default_model: null
+  max_tokens: 512
+  temperature: 0.7
+  top_p: 0.9
+  max_batch_size: 8
+  batch_timeout_ms: 50
+
+models:
+  registry_path: "config/models.yaml"
+  models_dir: "models"
+  auto_load_default: true
+
+limits:
+  max_request_tokens: 2048
+  max_concurrent_requests: 100
+  request_timeout_seconds: 60
+
+logging:
+  level: "INFO"
+  format: "json"
+  access_log: true
+
+metrics:
+  enabled: true
+  path: "/metrics"
+
+health:
+  path: "/health"
